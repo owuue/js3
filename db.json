@@ -1,0 +1,12 @@
+{
+  "products": [
+    { "id": 1, "title": "Keyboard", "price": 1200, "category": "Peripherals", "stock": 5 },
+    { "id": 2, "title": "Mouse", "price": 800, "category": "Peripherals", "stock": 12 },
+    { "id": 3, "title": "Monitor 24\"", "price": 5400, "category": "Displays", "stock": 3 },
+    { "id": 4, "title": "Monitor 27\"", "price": 8900, "category": "Displays", "stock": 7 },
+    { "id": 5, "title": "USB-C Cable", "price": 250, "category": "Accessories", "stock": 40 },
+    { "id": 6, "title": "Laptop Stand", "price": 950, "category": "Accessories", "stock": 9 },
+    { "id": 7, "title": "Webcam", "price": 1800, "category": "Peripherals", "stock": 4 },
+    { "id": 8, "title": "Headphones", "price": 2300, "category": "Accessories", "stock": 15 }
+  ]
+}
